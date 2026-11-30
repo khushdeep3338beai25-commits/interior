@@ -30,39 +30,6 @@ Every section is designed to communicate the studio's creative vision while high
 | GSAP | Advanced animations and motion effects |
 | GSAP ScrollTrigger | Scroll-based animations and transitions |
 
-## 🚀 Getting Started
-
-Follow these steps to run AUREVÉ locally.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/thecoretechnology/thecore-100-days-web.git
-```
-
-### 2. Navigate to the Project Folder
-
-```bash
-cd thecore-100-days-web
-```
-
-Navigate to the AUREVÉ project directory:
-
-```bash
-cd phase-3-complete-websites/site/day-058-interior-design
-```
-
-### 3. Open in Visual Studio Code
-
-```bash
-code .
-```
-
-### 4. Run the Website
-
-Open `index.html` directly in your browser.
-
-Alternatively, install the **Live Server** extension in Visual Studio Code and click **Go Live** for a better development experience.
 
 ## 📂 Website Sections
 
