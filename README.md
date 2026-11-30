@@ -4,25 +4,6 @@ AUREVÉ is a luxury interior design studio website that showcases timeless elega
 
 The website combines minimalist aesthetics with interactive storytelling, smooth transitions, and elegant motion effects to create a visually engaging experience.
 
-## ✨ Features
-
-- Premium luxury interior design aesthetic
-- Minimalist and sophisticated user interface
-- Immersive full-screen hero section
-- Transparent navigation with elegant interactions
-- Cinematic image overlays and transitions
-- GSAP-powered animations and interactions
-- GSAP ScrollTrigger-based scroll animations
-- Animated hero text reveals
-- Smooth image reveal effects
-- Interactive project preview cards
-- Animated statistics and counters
-- Parallax scrolling effects
-- Sophisticated hover interactions
-- Smooth section transitions
-- Responsive navigation and layouts
-- Optimized experience across desktop, tablet, and mobile
-
 ## 🎨 Design Philosophy
 
 AUREVÉ represents the intersection of contemporary creativity and timeless sophistication.
