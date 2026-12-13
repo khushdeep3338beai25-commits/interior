@@ -1,16 +1,6 @@
 
 # AUREVÉ
 ### Interior Design Studio
-
-<p align="center">
-  <strong>Timeless Spaces. Thoughtful Design. Refined Living.</strong>
-</p>
-
-<p align="center">
-  A digital experience celebrating the art of contemporary interiors,
-  architectural beauty, and timeless sophistication.
-</p>
-
 ---
 
 ## ✦ About AUREVÉ
