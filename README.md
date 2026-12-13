@@ -3,16 +3,6 @@
 ### Interior Design Studio
 ---
 
-## ✦ About AUREVÉ
-
-**AUREVÉ** is a luxury interior design studio website inspired by the beauty of modern architecture, understated elegance, and thoughtfully curated living spaces.
-
-Designed to reflect the sophistication of a premium interior design brand, the website combines immersive architectural photography, refined typography, minimalist layouts, and cinematic motion to create an engaging digital experience.
-
-Every detail is carefully considered — from the spacious compositions and subtle visual transitions to the elegant interactions that bring each space to life.
-
-The result is a refined digital identity where **architecture meets artistry and simplicity becomes sophistication.**
-
 ---
 
 ## ✧ Experience the Elegance
