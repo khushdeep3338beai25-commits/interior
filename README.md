@@ -1,47 +1,71 @@
+# ✦ AUREVÉ — Interior Design Studio
 
-# AUREVÉ
-### Interior Design Studio
----
+<p align="center">
+  <img src="https://img.shields.io/badge/INTERIOR-DESIGN-8B7965?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-COMPLETED-6F806D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/EXPERIENCE-PREMIUM-C5A880?style=for-the-badge" />
+</p>
 
----
+<h3 align="center">Timeless Spaces. Thoughtful Design. Refined Living.</h3>
 
-## ✧ Experience the Elegance
-
-- **Luxury Aesthetic** — A sophisticated visual identity inspired by contemporary interior design.
-- **Immersive Hero Experience** — Full-screen imagery with elegant typography and cinematic reveals.
-- **Minimalist Interface** — Clean compositions, generous whitespace, and carefully balanced layouts.
-- **Cinematic Transitions** — Smooth image overlays, animated reveals, and refined visual movement.
-- **Interactive Navigation** — Transparent navigation with subtle hover interactions.
-- **Project Showcases** — Beautifully presented architectural and interior design projects.
-- **Scroll Storytelling** — Scroll-triggered animations that create a seamless browsing experience.
-- **Parallax Effects** — Subtle depth and movement for a more immersive presentation.
-- **Animated Statistics** — Dynamic counters and engaging visual details.
-- **Responsive Experience** — Carefully adapted layouts for desktop, tablet, and mobile.
+<p align="center">
+  A digital expression of architectural beauty, contemporary interiors, and understated luxury.
+</p>
 
 ---
 
-## ◈ Design Language
+## ◈ Discover AUREVÉ
 
-AUREVÉ embraces a design philosophy rooted in **quiet luxury, architectural expression, and timeless simplicity.**
+**AUREVÉ** is a luxury interior design studio website that celebrates the relationship between architecture, aesthetics, and modern living.
 
-| Element | Design Direction |
+Inspired by contemporary architecture and the philosophy of quiet luxury, AUREVÉ delivers an immersive digital experience through elegant typography, carefully curated imagery, minimalist compositions, and cinematic animations.
+
+More than a website, it is a digital identity built around the belief that **great design is not about excess — it is about intention.**
+
+Every element contributes to a seamless visual journey, creating an atmosphere of sophistication, warmth, and timeless elegance.
+
+---
+
+## ✧ The Experience
+
+| Feature | Description |
 |---|---|
-| Visual Identity | Contemporary luxury |
-| Typography | Elegant and refined |
-| Layout | Minimalist and editorial |
-| Imagery | Premium architectural photography |
-| Composition | Spacious and balanced |
-| Interactions | Subtle and sophisticated |
-| Motion | Cinematic and fluid |
-| Overall Experience | Modern, immersive, timeless |
+| ◈ Luxury Visual Identity | An elegant aesthetic inspired by premium architectural studios. |
+| ✦ Cinematic Hero | Immersive imagery with refined typography and animated entrances. |
+| ◇ Editorial Layouts | Minimalist compositions with generous whitespace. |
+| ✧ Project Gallery | Curated architectural and interior design showcases. |
+| ◈ Smooth Navigation | Elegant navigation with interactive hover effects. |
+| ✦ Scroll Storytelling | Carefully sequenced animations triggered by scrolling. |
+| ◇ Parallax Effects | Subtle depth and movement across selected sections. |
+| ✧ Animated Counters | Dynamic statistics and engaging visual details. |
+| ◈ Responsive Design | Optimized layouts for desktop, tablet, and mobile. |
+
+---
+
+## ◈ Visual Identity
+
+AUREVÉ follows a design philosophy centered around quiet luxury, refined simplicity, and architectural storytelling.
+
+| Design Element | Direction |
+|---|---|
+| Aesthetic | Contemporary Luxury |
+| Typography | Elegant & Editorial |
+| Layout | Minimalist & Spacious |
+| Imagery | Premium Architectural Photography |
+| Composition | Balanced & Sophisticated |
+| Interactions | Subtle & Intuitive |
+| Animations | Cinematic & Fluid |
+| Experience | Timeless & Immersive |
 
 ---
 
 ## ✦ Technology Stack
 
-| Technology | Application |
+Built using modern frontend technologies to deliver a smooth, responsive, and visually engaging experience.
+
+| Technology | Purpose |
 |---|---|
-| HTML5 | Semantic website structure |
+| HTML5 | Semantic structure and content |
 | CSS3 | Styling, layouts, and responsive design |
 | JavaScript ES6+ | Interactive functionality |
 | GSAP | Advanced animations and transitions |
@@ -49,67 +73,38 @@ AUREVÉ embraces a design philosophy rooted in **quiet luxury, architectural exp
 
 ---
 
-## ◈ Website Experience
+## ◇ Explore the Studio
 
 | Section | Experience |
 |---|---|
-| Home | Immersive introduction to the AUREVÉ identity |
-| Studio | Creative philosophy, vision, and design approach |
-| Projects | Curated interior architecture and design showcases |
-| Contact | Studio enquiries and contact information |
+| **Home** | An immersive introduction to the AUREVÉ identity. |
+| **Studio** | Creative philosophy, vision, and design approach. |
+| **Projects** | Curated interior architecture and design showcases. |
+| **Contact** | Studio enquiries and communication. |
 
 ---
 
 ## ✧ Motion & Interactions
 
-Motion is an essential part of the AUREVÉ experience. Every animation is designed to complement the visual identity rather than distract from it.
+Motion is an integral part of the AUREVÉ experience. Every transition is designed to complement the visual language and enhance the storytelling.
 
-- **Hero Reveals** — Elegant text entrances and cinematic transitions.
-- **Image Animations** — Smooth image masks, reveals, and overlays.
-- **ScrollTrigger Effects** — Scroll-based section and content animations.
-- **Parallax Movement** — Subtle depth effects across selected imagery.
-- **Project Hover Effects** — Interactive previews and refined transitions.
-- **Animated Counters** — Dynamic statistics and visual storytelling.
-- **Section Transitions** — Fluid movement between content sections.
-
----
-
-## ◈ Getting Started
-
-Explore AUREVÉ locally in just a few steps.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/thecoretechnology/thecore-100-days-web.git
-```
-
-### 2. Navigate to the Project
-
-```bash
-cd thecore-100-days-web/phase-3-complete-websites/site/day-058-interior-design
-```
-
-### 3. Open in Visual Studio Code
-
-```bash
-code .
-```
-
-### 4. Launch the Website
-
-Open `index.html` directly in your browser.
-
-For a better local development experience, use the **Live Server** extension in Visual Studio Code and select **Go Live**.
+- **Cinematic Text Reveals** — Smooth entrances and elegant typography animations.
+- **Image Mask Transitions** — Refined image reveals and overlay effects.
+- **ScrollTrigger Animations** — Dynamic content entrances based on scroll position.
+- **Parallax Movement** — Subtle depth and movement throughout the experience.
+- **Interactive Project Cards** — Engaging hover states and image interactions.
+- **Animated Statistics** — Smooth numerical transitions.
+- **Fluid Section Transitions** — Seamless movement between visual compositions.
 
 ---
 
-## ✦ Project Structure
+## ◈ Project Structure
 
 ```text
 day-058-interior-design/
 │
 ├── index.html
+│
 ├── assets/
 │   ├── images/
 │   ├── fonts/
@@ -124,17 +119,43 @@ day-058-interior-design/
 └── README.md
 ```
 
-*Note: This represents the intended project organization. Actual filenames and directories may vary.*
+---
+
+## ✦ Getting Started
+
+Run AUREVÉ locally with these simple steps.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/thecoretechnology/thecore-100-days-web.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd thecore-100-days-web/phase-3-complete-websites/site/day-058-interior-design
+```
+
+**3. Open in Visual Studio Code**
+
+```bash
+code .
+```
+
+**4. Launch the website**
+
+Open `index.html` in your browser or use the **Live Server** extension in VS Code and click **Go Live**.
 
 ---
 
 ## ◈ Responsive by Design
 
-AUREVÉ is crafted to maintain its visual elegance across different devices.
+AUREVÉ maintains its visual identity and functionality across different screen sizes.
 
-- **Desktop** — Expansive imagery, editorial compositions, and immersive animations.
-- **Tablet** — Adaptive layouts and optimized navigation.
-- **Mobile** — Touch-friendly interactions, responsive imagery, and streamlined layouts.
+- **Desktop:** Expansive imagery, immersive layouts, and cinematic visual effects.
+- **Tablet:** Adaptive compositions and optimized navigation.
+- **Mobile:** Streamlined layouts, touch-friendly interactions, and responsive imagery.
 
 ---
 
@@ -142,27 +163,29 @@ AUREVÉ is crafted to maintain its visual elegance across different devices.
 
 - Luxury-inspired digital brand identity.
 - Architecture-driven visual storytelling.
-- Immersive and editorial-style layouts.
+- Elegant editorial-style compositions.
 - Advanced GSAP animation techniques.
 - Smooth scroll-based interactions.
 - Refined typography and visual hierarchy.
 - Responsive frontend development.
-- Attention to detail across every section.
+- Attention to detail across every interaction.
 
 ---
 
-## License
+## ◈ License
 
 This project is created for educational, creative, and portfolio purposes.
 
 ---
 
 <p align="center">
-  <strong>AUREVÉ</strong>
+  <h2 align="center">AUREVÉ</h2>
+  <p align="center"><em>Interior Design Studio</em></p>
+  <p align="center">Timeless Spaces. Thoughtful Design. Refined Living.</p>
   <br>
-  <em>Interior Design Studio</em>
-  <br><br>
-  Timeless Spaces. Thoughtful Design. Refined Living.
-  <br><br>
-  © 2026 AUREVÉ. All Rights Reserved.
+  <p align="center">© 2026 AUREVÉ. All Rights Reserved.</p>
+</p>
+
+<p align="center">
+  <sub>Designed with intention. Created with elegance.</sub>
 </p>
